@@ -1,0 +1,13 @@
+# avasullivan-hq34 local ignores (f7370c)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.mypy_cache/
+coverage.xml
+*.log
